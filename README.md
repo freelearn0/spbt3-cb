@@ -1,0 +1,7 @@
+# SpringBoot3 秘籍
+
+> 原文：[`zh.annas-archive.org/md5/03856d9ba57ded8ee30c8c15c1691585`](https://zh.annas-archive.org/md5/03856d9ba57ded8ee30c8c15c1691585)
+> 
+> 译者：[飞龙](https://github.com/wizardforcel)
+> 
+> 协议：[CC BY-NC-SA 4.0](http://creativecommons.org/licenses/by-nc-sa/4.0/)
